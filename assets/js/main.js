@@ -46,7 +46,7 @@
       var okY = activeYear === "semua" || r.getAttribute("data-y") === activeYear;
       var okQ = !q || r.textContent.toLowerCase().indexOf(q) !== -1;
       r.hidden = !(okY && okQ);
-      if (!r.hidden) { count++; total += parseFloat(r.getAttribute("data-amt")); }
+      if (!r.hidden) count++;
     });
     if (countEl) countEl.textContent = count + " pesanan";
     if (totalEl) totalEl.textContent = fmt(total);
