@@ -239,6 +239,15 @@ tfoot td{font-weight:600;background:var(--mist);border-bottom:0}
 .lb-prev{left:1rem;top:50%;transform:translateY(-50%)}
 .lb-next{right:1rem;top:50%;transform:translateY(-50%)}
 
+/* Galeri projek: tajuk kiri, 2 gambar kanan */
+.gallery-group{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:1.25rem 3rem;align-items:start}
+.gallery-group header{display:block;margin:0;padding-top:.25rem}
+.gallery-group header p{margin-top:.5rem}
+.gallery-group .photos{grid-template-columns:repeat(2,1fr)}
+.gallery-group.gallery-wide{grid-template-columns:1fr}
+@media (max-width:900px){.gallery-group{grid-template-columns:1fr}}
+@media (max-width:640px){.gallery-group .photos-wide{grid-template-columns:1fr}}
+
 /* ---------- Maklumat syarikat ---------- */
 .facts{display:grid;grid-template-columns:220px 1fr;border-top:2px solid var(--navy);margin:0}
 .facts dt,.facts dd{padding:.85rem 0;border-bottom:1px solid var(--line);margin:0}
