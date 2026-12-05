@@ -215,7 +215,7 @@ p{margin:0 0 1em;max-width:68ch}
 .gallery-group h2{font-size:clamp(1.5rem,2.6vw,2rem);margin:0}
 .gallery-group header p{margin:0;color:var(--muted)}
 .photos{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
-.photos button{padding:0;border:var(--frame) solid var(--navy);background:var(--mist);cursor:zoom-in;aspect-ratio:3/4;overflow:hidden}
+.photos button{padding:0;border:0;background:var(--mist);cursor:zoom-in;aspect-ratio:3/4;overflow:hidden}
 .photos img{width:100%;height:100%;object-fit:cover}
 .photos-wide{grid-template-columns:repeat(2,1fr)}
 .photos-wide button{aspect-ratio:3/2;background:#fff}
